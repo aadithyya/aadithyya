@@ -1,4 +1,4 @@
-# 💫 About Me:
+#  About Me:
 i'm an under-grad student <br>studying cloud computing , machine-learning and devops
 
 
